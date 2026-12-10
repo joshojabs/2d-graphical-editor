@@ -3,6 +3,14 @@
 
 An interactive 2D graphical editor built using vanilla JavaScript and the native HTML5 Canvas API, featuring geometric calculations, shape manipulation, drawing persistence and automated testing.
 
+
+## Application Preview
+
+![2D Graphical Editor demonstrating geometric overlap detection](docs/screenshots/editor-demo.png)
+
+The editor highlights overlapping shapes using dashed orange bounding boxes, demonstrating real-time geometric intersection detection and interactive canvas rendering.
+
+
 ## Project Background
 
 This is an older personal project that I recently recovered from my hard drive after thinking I had lost it.
@@ -121,6 +129,39 @@ I believe software development is not only about creating new applications, but 
 ## Project Status
 
 Functional MVP. Further improvements may be introduced as the project evolves.
+
+
+## Automated Testing
+
+The application uses the native Node.js test runner to verify mathematical calculations, geometric operations, state management and editor interactions.
+
+The automated tests cover:
+
+- Coordinate calculations and grid snapping
+- Rectangle intersection and edge contact
+- Circle intersection and tangency
+- Circle-to-rectangle intersection
+- Centre-preserving rotation
+- Shape serialisation and deserialisation
+- Invalid JSON import rejection
+- Scaled canvas coordinate conversion
+- Undo and redo functionality
+- Drawing and dragging interactions
+- Prevention of zero-sized shapes
+
+### Latest Test Results
+
+- Tests passed: 11/11
+- Failed: 0
+- Skipped: 0
+- Execution time: approximately 301 ms
+
+All configured automated tests passed successfully.
+
+To run the tests:
+
+    npm test
+
 
 ## Author
 
