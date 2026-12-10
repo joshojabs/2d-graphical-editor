@@ -1,0 +1,19 @@
+{
+  "name": "2d-graphical-editor",
+  "version": "0.1.0",
+  "description": "Interactive 2D graphical editor built with HTML5 Canvas and Vanilla JavaScript",
+  "main": "src/index.html",
+  "scripts": {
+    "dev": "npx serve src -p 3000",
+    "test": "node --test --experimental-vm-modules tests/"
+  },
+  "keywords": ["2d-editor", "canvas", "graphics"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+  
+}
+
+
