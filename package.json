@@ -1,3 +1,4 @@
+
 {
   "name": "2d-graphical-editor",
   "version": "0.1.0",
@@ -5,15 +6,17 @@
   "main": "src/index.html",
   "scripts": {
     "dev": "npx serve src -p 3000",
-    "test": "node --test --experimental-vm-modules tests/"
+    "test": "node --test"
   },
-  "keywords": ["2d-editor", "canvas", "graphics"],
+  "keywords": [
+    "2d-editor",
+    "canvas",
+    "graphics"
+  ],
   "author": "",
   "license": "MIT",
   "devDependencies": {
     "serve": "^14.2.1"
-  }
-  
+  },
+  "type": "module"
 }
-
-

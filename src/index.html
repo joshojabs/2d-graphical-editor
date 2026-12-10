@@ -1,26 +1,110 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
   <title>2D Graphical Editor</title>
+
   <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
+
   <header>
     <h1>2D Editor</h1>
+
     <div class="toolbar">
-      <button id="btn-rectangle">Rectangle</button>
-      <button id="btn-circle">Circle</button>
-      <button id="btn-select">Select / Move</button>
+
+      <button id="btn-rectangle">
+        Rectangle
+      </button>
+
+      <button id="btn-circle">
+        Circle
+      </button>
+
+      <button
+        id="btn-select"
+        class="active"
+        aria-pressed="true"
+      >
+        Select / Move
+      </button>
+
       <button id="btn-clear">Clear</button>
+      <button id="btn-delete">Delete</button>
+
+      <button id="btn-rotate">Rotate 90°</button>
+
+      <button id="btn-undo">Undo</button>
+      <button id="btn-redo">Redo</button>
+
+      <label>
+        <input type="checkbox" id="grid">
+        Snap grid
+      </label>
+
+      <button id="btn-save">Save</button>
+      <button id="btn-load">Load</button>
+
+      <button id="btn-export">Export JSON</button>
+
+      <label>
+        Import JSON
+
+        <input
+          id="import"
+          type="file"
+          accept=".json,application/json"
+        >
+      </label>
+
     </div>
   </header>
+
+  <section class="properties">
+
+    <label>
+      Width / diameter
+
+      <input
+        id="width"
+        type="number"
+        min="1"
+        step="any"
+      >
+    </label>
+
+    <label>
+      Height
+
+      <input
+        id="height"
+        type="number"
+        min="1"
+        step="any"
+      >
+    </label>
+
+    <button id="btn-resize">
+      Apply dimensions
+    </button>
+
+    <span id="status" role="status"></span>
+
+  </section>
 
   <main>
     <canvas id="editor-canvas"></canvas>
   </main>
 
   <script type="module" src="js/main.js"></script>
+
 </body>
 </html>

@@ -1,3 +1,4 @@
+
 * {
   margin: 0;
   padding: 0;
@@ -14,9 +15,11 @@ body {
 header {
   background: #2d2d2d;
   padding: 12px 20px;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
+
   border-bottom: 2px solid #444;
 }
 
@@ -34,10 +37,13 @@ button {
   background: #444;
   color: #fff;
   border: none;
+
   padding: 6px 14px;
   border-radius: 4px;
+
   cursor: pointer;
   font-size: 0.9rem;
+
   transition: background 0.15s;
 }
 
@@ -51,15 +57,56 @@ button.active {
 
 main {
   padding: 16px;
+
   display: flex;
   justify-content: center;
   align-items: flex-start;
+
   min-height: calc(100vh - 70px);
 }
 
 #editor-canvas {
   background: #ffffff;
   border-radius: 4px;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+
   cursor: crosshair;
+}
+
+header,
+.toolbar,
+.properties {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.toolbar,
+.properties {
+  align-items: center;
+}
+
+.properties {
+  display: flex;
+  padding: 12px 20px;
+  background: #252525;
+}
+
+.properties input {
+  width: 90px;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+#editor-canvas {
+  max-width: 100%;
+  height: auto;
+  touch-action: none;
+}
+
+#status {
+  color: #ddd;
 }
